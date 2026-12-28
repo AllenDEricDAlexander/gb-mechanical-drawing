@@ -1,0 +1,14 @@
+/work/
+/output/
+/outputs/
+*.bak
+*.dwl
+*.dwl2
+*.log
+*.sv$
+*.ttf
+*.otf
+*.shx
+*.env
+*.dwg
+!skills/gb-mechanical-drawing/assets/图框模板.dwg

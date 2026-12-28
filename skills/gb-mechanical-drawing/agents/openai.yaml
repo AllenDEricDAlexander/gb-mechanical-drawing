@@ -1,0 +1,4 @@
+interface:
+  display_name: "国标机械加工图"
+  short_description: "按个人图框和长仿宋样式制作第一角机械加工图，先预览再交付可编辑 DWG"
+  default_prompt: "使用 $gb-mechanical-drawing 根据本次零件资料生成单张国标加工图 PNG，等我确认后再输出 DWG。"
